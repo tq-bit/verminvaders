@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tq-bit/verminvaders/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/tq-bit/verminvaders?style=flat&color=FF7000"></a>
+  <a href="https://github.com/tq-bit/verminvaders/blob/main/LICENSE.md"><img alt="License: MIT" src="https://img.shields.io/github/license/tq-bit/verminvaders?style=flat&color=FF7000"></a>
   <img alt="Last Commit" src="https://img.shields.io/github/last-commit/tq-bit/verminvaders?style=flat">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-24%2B-339933?style=flat&logo=nodedotjs&logoColor=white">
   <img alt="Playwright" src="https://img.shields.io/badge/Playing%20with-Playwright-2EAD33?style=flat&logo=playwright&logoColor=white">
@@ -26,7 +26,7 @@ If you're curious about the game yourself, you can find it under **https://tq-bi
 
 ## Quickstart
 
-Close the repos, install dependencies, run the game
+Clone the repo, install dependencies, run the game
 
 ```bash
 git clone git@github.com:tq-bit/verminvaders.git
@@ -193,4 +193,4 @@ Two layers are adjustable:
 
 ## License
 
-This project is licensed under the [MIT License](./LICENSE).
+This project is licensed under the [MIT License](./LICENSE.md).
